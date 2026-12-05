@@ -1,0 +1,70 @@
+  <!-- ================= 互动模块 · 拖拽匹配 ================= -->
+  <section id="view-match" class="view">
+    <div class="match-top">
+      <div class="mt">任务五 · <b>归衡：推动正向复苏</b></div>
+      <div class="sp"></div>
+      <div class="mc">已归位 <b id="mCount">0</b> / 8</div>
+      <button class="mini" id="mSound">音效：开</button>
+      <button class="mini" id="mReset">重新打乱</button>
+    </div>
+    <div class="match-body">
+      <div class="qcard">
+        <h2>五、归衡：推动正向复苏</h2>
+        <div class="mat"><em>材料四：</em>当地推行禁牧休牧、草畜平衡、划区轮牧，退耕还草、围栏封育、人工补播，为草场减负休养。“十四五”期间伊犁州直完成草地修复治理 377.74 万亩，草原禁牧 422.01 万亩、草畜平衡 3918.77 万亩；健康草原面积占比 82.49%，部分禁牧区生产力较 2019 年增长约 20%。</div>
+        <div class="mini-stats">
+          <div><b>377.74</b><i>万亩 修复治理</i></div>
+          <div><b>422.01</b><i>万亩 草原禁牧</i></div>
+          <div><b>82.49%</b><i>健康草原占比</i></div>
+        </div>
+        <div class="task"><small>任务五 · 想一想</small>治理首先作用于哪个要素？植被恢复后，土壤、水文、生物会出现哪些改善？</div>
+        <div class="keybox">
+          <span class="lb">第一问</span>
+          <span class="kv" id="mKey">？</span>
+          <button class="kbtn" id="mKeyBtn">显示答案</button>
+        </div>
+      </div>
+      <div class="match-right">
+        <div class="zones" id="mZones"></div>
+        <div class="pool">
+          <div class="poolhint">拖动卡片 → 放到对应要素；也可点卡片再点要素</div>
+          <div id="mCards" style="display:flex;flex-wrap:wrap;gap:13px 16px"></div>
+        </div>
+        <div class="match-bar">
+          <div class="done">进度 <b id="mDoneN">0</b> / 8</div>
+          <div class="track"><i id="mTrack"></i></div>
+          <div class="sp" style="flex:1"></div>
+        </div>
+        <div class="mwin" id="mWin"><span class="cc">✓</span><span>植被恢复 → 土壤增肥 · 径流趋稳 · 生物回迁 → 整体复苏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 互动模块 · 成果反馈 ================= -->
+  <section id="view-feedback" class="view">
+    <div class="fb-grid">
+      <div class="fb-sheet">
+        <div class="fb-head"><h2>课后学习成果反馈</h2><span>自我评价 · 点选符合你情况的等级</span></div>
+        <div id="fbRows"></div>
+        <div class="fb-fill">
+          <div class="slogan">一处受扰，整体连锁 · 一处修复，整体复苏</div>
+          <div class="chain"><i>相依</i><b>→</b><i>联系</i><b>→</b><i>演化</i><b>→</b><i>失序</i><b>→</b><i>归衡</i></div>
+        </div>
+        <div class="fb-progress">
+          <span>已完成 <b id="fbDone">0</b> / 4 项</span>
+          <div class="track"><i id="fbTrack"></i></div>
+          <button class="mini" id="fbReset">清空</button>
+        </div>
+      </div>
+      <div class="fb-side">
+        <div class="fb-card">
+          <div class="st">课后任务</div>
+          <p>以“如果伊犁河谷的<strong>西向开口</strong>被封闭”为假设，用箭头图推演<strong>气候、水文、土壤、植被</strong>的连锁变化。</p>
+          <p>再用一句话概括：为什么说“<strong>一处受扰，整体连锁</strong>”？</p>
+        </div>
+        <div class="fb-card">
+          <div class="st">本课逻辑</div>
+          <div class="logic">识别要素 → 建立联系 → 理解功能 → 把握演化 → 回应干扰<br><span>相依 · 联系 · 演化 · 失序 · 归衡</span></div>
+        </div>
+      </div>
+    </div>
+  </section>

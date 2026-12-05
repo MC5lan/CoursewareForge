@@ -1,0 +1,37 @@
+# ---------- 构建产物（可由构建脚本重新生成）----------
+build/py38/
+dist/
+dist-single/
+dist-installer/
+
+# ---------- 用户课件（体积大且含个人内容，绝不提交）----------
+*.enbx
+*.ppt
+# 生成的放映 HTML 一律排除；引擎资源里的交互模板要保留
+*.html
+!build/engine/assets/**/*.html
+# 演示课件由 build/tools/make_sample.py 生成
+build/sample.pptx
+dist/demo.pptx
+
+# ---------- 临时/调试 ----------
+build/*.log
+build/*.png
+build/scratch/
+*.tmp
+*.pyc
+__pycache__/
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- 本地 AI 助手的记忆 ----------
+.harness/
+
+# ---------- 临时调试 ----------
+build/gs*.txt
+build/tools/_*.py
