@@ -35,3 +35,4 @@ desktop.ini
 # ---------- 临时调试 ----------
 build/gs*.txt
 build/tools/_*.py
+build/*.txt
