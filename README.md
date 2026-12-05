@@ -35,14 +35,20 @@
 
 ### 给使用者
 
-下载 `CoursewareForge-Setup.exe`，双击安装：
+从 [Releases](https://github.com/MC5lan/CoursewareForge/releases/latest) 下载：
+
+| 文件 | 说明 |
+|---|---|
+| **CoursewareForge-Setup.exe** | 推荐。安装器，可选装到本机或 U 盘，位置可自定义 |
+| CoursewareForge.exe | 免安装单文件版，首次启动自解压运行时 |
+| INSTALL-README.txt | 使用者说明（安装、快捷键、卸载、常见问题） |
+
+安装器提供两种目标：
 
 - **安装到本机** —— 默认 `%LOCALAPPDATA%\Programs\CoursewareForge`，
   不需要管理员权限，教室机器没有管理员账号也能装
 - **安装到 U 盘** —— 装成绿色版，程序与运行时都在 U 盘里，
   换台机器插上就能用，不写注册表、不装服务
-
-或者直接用免安装的 `CoursewareForge.exe`（单文件，首次启动自解压运行时）。
 
 然后把课件拖进窗口 → 点「开始转换」→ 源文件旁边生成同名 `.html`。
 
